@@ -1,0 +1,17 @@
+{
+  "required": false,
+  "package": "com.poi0prr0.solsticktweaks.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "LunchBagItemMixin"
+  ],
+  "client": [
+    "LivingEntityMixin",
+    "LunchBagItemRendererMixin",
+    "LunchBagOverlayRendererMixin",
+    "StomachOverlayRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

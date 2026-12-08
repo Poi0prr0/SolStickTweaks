@@ -1,0 +1,29 @@
+{
+  "itemGroup.solstick": "Spice of Life: Stick Edition",
+  "creative.solstick.title": "Spice of Life: Stick Edition",
+  "container.solstick.lunch_bag": "Bolsa de almuerzo",
+  "item.solstick.lunch_bag": "Bolsa de almuerzo",
+
+  "tooltip.solstick.lunch_bag.state.closed": "%s para abrir",
+  "tooltip.solstick.lunch_bag.state.open": "%s para cerrar",
+  "key.categories.solstick": "Spice of Life: Stick Edition",
+  "key.solstick.stomach_overlay": "Mostrar historial del estómago",
+  "sound.solstick.lunch_bag_open": "Bolsa de almuerzo abierta",
+  "sound.solstick.lunch_bag_close": "Bolsa de almuerzo cerrada",
+  "sound.solstick.lunch_bag_insert": "Comida guardada en la bolsa",
+  "sound.solstick.lunch_bag_output": "Comida sacada de la bolsa",
+
+  "gui.solstick.best_food_first": "Mejor comida primero",
+  "gui.solstick.stomach_queue": "Historial del estómago",
+  "gui.solstick.next_to_exit": "siguiente en salir",
+  "gui.solstick.is_next_to_exit": " es el siguiente en salir",
+  "gui.solstick.empty": " - (vacío)",
+
+  "solstick.configuration.title": "Configuración de SOLStick",
+  "solstick.configuration.section.solstick.common.toml": "Configuración de SOLStick",
+  "solstick.configuration.section.solstick.common.toml.title": "Configuración de SOLStick",
+  "solstick.configuration.stomachQueueSize": "Tamaño del historial del estómago",
+  "solstick.configuration.stomachQueueSize.tooltip": "Cuántas comidas recientes recuerda el estómago. Las más antiguas salen primero al llenarse.",
+  "solstick.configuration.foodDecayPercent": "Porcentaje de desgaste por comida",
+  "solstick.configuration.foodDecayPercent.tooltip": "Reducción acumulativa al repetir una comida. Cada repetición multiplica la efectividad actual por (1 - desgaste%). Ejemplo con 6%: 100% -> 94% -> 88.36% -> 83.06%."
+}

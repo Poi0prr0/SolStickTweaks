@@ -1,0 +1,45 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="solsticktweaks"
+version="1.0.0"
+displayName="Spice of Life: Stick Edition - Tweaks"
+logoFile="icon.png"
+logoBlur=false
+authors="Poi0prr0"
+description='''
+Mejoras de calidad de vida para Spice of Life: Stick Edition (selección de comida con rueda del ratón en el tooltip, compatibilidad con Eating Animation y traducción completa al español).
+'''
+
+[[dependencies.solsticktweaks]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.solsticktweaks]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.solsticktweaks]]
+    modId="solstick"
+    type="required"
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.solsticktweaks]]
+    modId="eatinganimation"
+    type="optional"
+    versionRange="*"
+    ordering="AFTER"
+    side="CLIENT"
+
+[[mixins]]
+    config="solsticktweaks.mixins.json"
